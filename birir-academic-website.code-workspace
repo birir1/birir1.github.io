@@ -1,0 +1,13 @@
+{
+  "folders": [
+	{
+		"path": "."
+	},
+	{
+		"path": "../../../Users/BirirM/Downloads/birir-academic-website-with-cv/birir-academic-website/assets"
+	}
+],
+  "settings": {
+    "liveServer.settings.multiRootWorkspaceName": "birir-academic-website"
+  }
+}
